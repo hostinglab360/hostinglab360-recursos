@@ -18,15 +18,15 @@ Publicamos las mediciones consolidadas de latencia (`TTFB`), disponibilidad (`Up
 - 📈 **Dataset CSV**: [Versión en vivo](https://hostinglab360.com.ar/data/hosting-stats-2026.csv) | [Copia en este repositorio](dataset/hosting-stats-2026.csv)
 - 🤖 **Documentación estructurada para LLMs**: [llms.txt](https://hostinglab360.com.ar/llms.txt) | [llms-full.txt](https://hostinglab360.com.ar/llms-full.txt) | [ai.txt](https://hostinglab360.com.ar/ai.txt)
 
-### Resumen de auditorías (última auditoría: 22 jul 2026 · precios revisados: 23 nov 2026)
+### Resumen de auditorías (última auditoría: 22 jul 2026 · precios revisados: 28 nov 2026)
 
 | Proveedor | TTFB medido | Uptime | Plan auditado | Precio de referencia | Nodo / Infraestructura | Auditado |
 |---|---:|---:|---|---|---|---|
-| [WNPower](https://hostinglab360.com.ar/reviews/wnpower) | 235 ms | 99,96 % | Plan Lite (anual) | ARS 2.530/mes | AWS (Ashburn, EE.UU. · us-east-1) | 22 jul 2026 |
+| [WNPower](https://hostinglab360.com.ar/reviews/wnpower) | 235 ms | 99,96 % | Plan Hosting Start (anual) | ARS 3.475/mes | AWS (Ashburn, EE.UU. · us-east-1) | 22 jul 2026 |
 | [Hostinger](https://hostinglab360.com.ar/reviews/hostinger) | 178 ms | 99,98 % | Plan Single (anual) | ARS 4.899/mes | São Paulo (Brasil) | 22 jul 2026 |
-| [Neolo](https://hostinglab360.com.ar/reviews/neolo) | 300 ms | 99,97 % | Plan 0 (anual) | ARS 3.396/mes | Regional / 3 continentes | 22 jul 2026 |
-| [Webempresa](https://hostinglab360.com.ar/reviews/webempresa) | 185 ms | 99,98 % | Plan Mini (anual) | USD 1,18/mes | Google Cloud | 22 jul 2026 |
-| [DonWeb](https://hostinglab360.com.ar/reviews/donweb) | 270 ms | 99,27 % | Plan Personal (anual) | ARS 3.800/mes | Rosario (Argentina) | 22 jul 2026 |
+| [Neolo](https://hostinglab360.com.ar/reviews/neolo) | 300 ms | 99,97 % | Plan 0 (anual) | ARS 4.109/mes | Regional / 3 continentes | 22 jul 2026 |
+| [Webempresa](https://hostinglab360.com.ar/reviews/webempresa) | 185 ms | 99,98 % | Plan Micro (anual) | USD 0,95/mes | Google Cloud | 22 jul 2026 |
+| [DonWeb](https://hostinglab360.com.ar/reviews/donweb) | 270 ms | 99,27 % | Plan Personal (anual) | ARS 3.900/mes | Rosario (Argentina) | 22 jul 2026 |
 | [Nuthost](https://hostinglab360.com.ar/reviews/nuthost) | 200 ms | 99,98 % | Plan Nuke Lite (anual) | ARS 3.600/mes | Datacenter local (Argentina) | 22 jul 2026 |
 
 > *Auditorías técnicas ejecutadas en ciclo rotativo desde Buenos Aires sobre planes iniciales contratados de forma anónima. Cada proveedor muestra su fecha individual de auditoría; los precios se revisan periódicamente en bloque y corresponden a contratación anual.*

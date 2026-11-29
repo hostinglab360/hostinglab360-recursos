@@ -1,7 +1,7 @@
 rank,id,name,ttfb_ms,uptime_percent,price_ars,price_usd,plan,server_location,review_url,renewal_ars,measured_at
-1,"wnpower","WNPower",235,99.96,2530,,"Plan Lite (anual)","AWS (Ashburn, EE.UU. · us-east-1)","https://hostinglab360.com.ar/reviews/wnpower",11499,"2026-07-22"
+1,"wnpower","WNPower",235,99.96,3475,,"Plan Hosting Start (anual)","AWS (Ashburn, EE.UU. · us-east-1)","https://hostinglab360.com.ar/reviews/wnpower",13900,"2026-07-22"
 2,"hostinger","Hostinger",178,99.98,4899,,"Plan Single (anual)","São Paulo (Brasil)","https://hostinglab360.com.ar/reviews/hostinger",9699,"2026-07-22"
-3,"neolo","Neolo",300,99.97,3396,,"Plan 0 (anual)","Regional / 3 continentes","https://hostinglab360.com.ar/reviews/neolo",6792,"2026-07-22"
-4,"webempresa","Webempresa",185,99.98,,1.18,"Plan Mini (anual)","Google Cloud","https://hostinglab360.com.ar/reviews/webempresa",,"2026-07-22"
-5,"donweb","DonWeb",270,99.27,3800,,"Plan Personal (anual)","Rosario (Argentina)","https://hostinglab360.com.ar/reviews/donweb",11990,"2026-07-22"
+3,"neolo","Neolo",300,99.97,4109,,"Plan 0 (anual)","Regional / 3 continentes","https://hostinglab360.com.ar/reviews/neolo",8218,"2026-07-22"
+4,"webempresa","Webempresa",185,99.98,,0.95,"Plan Micro (anual)","Google Cloud","https://hostinglab360.com.ar/reviews/webempresa",,"2026-07-22"
+5,"donweb","DonWeb",270,99.27,3900,,"Plan Personal (anual)","Rosario (Argentina)","https://hostinglab360.com.ar/reviews/donweb",6900,"2026-07-22"
 6,"nuthost","Nuthost",200,99.98,3600,,"Plan Nuke Lite (anual)","Datacenter local (Argentina)","https://hostinglab360.com.ar/reviews/nuthost",9000,"2026-07-22"

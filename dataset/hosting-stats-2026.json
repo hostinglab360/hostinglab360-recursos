@@ -1,8 +1,8 @@
 {
   "schemaVersion": "2.0",
-  "lastUpdate": "2026-11-24",
+  "lastUpdate": "2026-11-29",
   "benchmarkDate": "2026-07-22",
-  "pricesReviewedAt": "2026-11-23",
+  "pricesReviewedAt": "2026-11-28",
   "methodology": "Auditorías de rendimiento realizadas con conexión local desde Buenos Aires, Argentina. Se contratan planes reales de forma anónima y se miden latencia (TTFB) y disponibilidad (Uptime) bajo el mismo protocolo.",
   "testEnvironment": {
     "cms": "WordPress",
@@ -18,13 +18,13 @@
       "currentTTFB": "235ms",
       "uptimePercent": 99.96,
       "price": {
-        "ars": 2530,
-        "renewalArs": 11499,
+        "ars": 3475,
+        "renewalArs": 13900,
         "period": "monthly",
-        "plan": "Plan Lite (anual)",
-        "note": "Se renueva a ARS 11.499/mes + IVA. Pagá en 3, 6 y 12 cuotas con Mercado Pago."
+        "plan": "Plan Hosting Start (anual)",
+        "note": "Precios sin IVA. Se renueva a ARS 13.900/mes + IVA. Pagá en 3, 6 y 12 cuotas con Mercado Pago."
       },
-      "discountBadge": "78% OFF",
+      "discountBadge": "75% OFF",
       "localCurrency": true,
       "trustpilot": 4.5,
       "bestFor": "Estabilidad, soporte humano y uptime sobre AWS",
@@ -48,7 +48,7 @@
         "renewalArs": 9699,
         "period": "monthly",
         "plan": "Plan Single (anual)",
-        "note": "Se renueva a ARS 9.699/mes."
+        "note": "ARS 58.788/año (sin IVA). Se renueva a ARS 9.699/mes. Hasta 12 cuotas con tarjeta."
       },
       "discountBadge": "60% OFF",
       "localCurrency": true,
@@ -71,13 +71,13 @@
       "currentTTFB": "300ms",
       "uptimePercent": 99.97,
       "price": {
-        "ars": 3396,
-        "renewalArs": 6792,
+        "ars": 4109,
+        "renewalArs": 8218,
         "period": "monthly",
         "plan": "Plan 0 (anual)",
-        "note": "Se renueva a $6.792/mes"
+        "note": "1 web estática. Se renueva a $8.218/mes. Garantía 30 días."
       },
-      "discountBadge": "50% off",
+      "discountBadge": "50% OFF",
       "localCurrency": true,
       "trustpilot": 4.7,
       "bestFor": "Soporte técnico 24/7 humano en español",
@@ -97,12 +97,13 @@
       "currentTTFB": "185ms",
       "uptimePercent": 99.98,
       "price": {
-        "usd": 1.18,
+        "usd": 0.95,
+        "renewalUsd": 142,
         "period": "monthly",
-        "plan": "Plan Mini (anual)",
-        "note": "90% descuento inicial."
+        "plan": "Plan Micro (anual)",
+        "note": "USD 11,36 el 1° año. Renueva a USD 142/año + impuestos (20 GB, hasta 2 webs)."
       },
-      "discountBadge": "90% DESCUENTO",
+      "discountBadge": "92% DESCUENTO",
       "localCurrency": false,
       "taxWarning": "Precio en dólares más impuestos para Argentina",
       "trustpilot": 4.8,
@@ -124,13 +125,13 @@
       "currentTTFB": "270ms",
       "uptimePercent": 99.27,
       "price": {
-        "ars": 3800,
-        "renewalArs": 11990,
+        "ars": 3900,
+        "renewalArs": 6900,
         "period": "monthly",
         "plan": "Plan Personal (anual)",
-        "note": "Se renueva a $11.990/mes."
+        "note": "$46.800/año o 12 cuotas de $4.616 (IVA incluido). Se renueva a $6.900/mes."
       },
-      "discountBadge": "AHORRA 34%",
+      "discountBadge": "AHORRA 43%",
       "localCurrency": true,
       "warnings": "Incidencias reportadas en diciembre de 2025 (MySQL, pagos y Cloudflare)",
       "trustpilot": 4.6,
@@ -155,7 +156,7 @@
         "renewalArs": 9000,
         "period": "monthly",
         "plan": "Plan Nuke Lite (anual)",
-        "note": "Se renueva a $9.000/mes"
+        "note": "Precios en pesos con IVA incluido. Se renueva a $9.000/mes."
       },
       "discountBadge": "Ahorro 60%",
       "localCurrency": true,
